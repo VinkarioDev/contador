@@ -45,9 +45,35 @@ body{
     text-transform: uppercase;
 }
 
-.buttons button:hover{
-    border: 1px solid blue;
+.buttons button:nth-child(1):hover{
+    border: 1px solid red;
+    color: red;
     transition: 300ms ease-in-out all;
     font-weight: bold;
 }
+
+
+.buttons button:nth-child(2):hover{
+    border: 1px solid blue;
+    color: blue;
+    transition: 300ms ease-in-out all;
+    font-weight: bold;
+}
+.buttons button:nth-child(3):hover{
+    border: 1px solid green;
+    color: green;
+    transition: 300ms ease-in-out all;
+    font-weight: bold;
+}
+
+.buttons button:nth-child(3):focus{
+    border: 1px solid green;
+}
+.buttons button:nth-child(2):focus{
+    border: 1px solid blue;
+}
+.buttons button:nth-child(1):focus{
+    border: 1px solid red;
+}
+
 

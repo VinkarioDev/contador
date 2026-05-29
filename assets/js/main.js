@@ -7,6 +7,7 @@ console.log(cont);
 increment.addEventListener("click", () => {
   let contador = Number(cont.innerHTML);
   contador++;
+  cont.style.color='green'
   cont.innerHTML = contador;
 });
 decrement.addEventListener("click", () => {
@@ -15,11 +16,13 @@ decrement.addEventListener("click", () => {
     cont.innerHTML = "0";
   } else {
     contador--;
+    cont.style.color='red'
     cont.innerHTML = contador;
   }
 });
 
 reset.addEventListener("click", () => {
   let contador = Number(cont.innerHTML);
+  cont.style.color='blue'
   cont.innerHTML = "0";
 });
